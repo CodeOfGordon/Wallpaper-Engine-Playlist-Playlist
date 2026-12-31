@@ -1,7 +1,14 @@
 # Wallpaper-Engine-Playlist-Playlist
+
+[![Wallpaper Engine Playlist Scheduler — video tutorial](assets/wallpaper_playlist.gif)](https://www.youtube.com/watch?v=swzCGiqUkmg)
+*Click the preview above to watch the full video tutorial on YouTube.*
+
 This site will help in allowing you to cycle through your Wallpaper Engine playlists depending on the time you set it to.
 
 Essentially, it is a playlist for Wallpaper Engine playlist.
 
-## The link to the site is the github-pages site found on the bottom right corner
-## or by clicking this link https://codeofgordon.github.io/Wallpaper-Engine-Playlist-Playlist/
+## Live site
+https://codeofgordon.github.io/Wallpaper-Engine-Playlist-Playlist/
+
+## Video tutorial
+https://www.youtube.com/watch?v=swzCGiqUkmg
